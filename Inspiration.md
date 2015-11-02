@@ -1,0 +1,1 @@
+http://blog.endpoint.com/2014/07/customizing-nestable-jquery-plugin.html
